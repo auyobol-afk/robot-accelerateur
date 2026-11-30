@@ -1,6 +1,8 @@
 Ticker,Direction,Price,Rel_Volume,Stoch_K,Pattern
-MU,SHORT,601.25,1.43,19.0,3 indicateurs verts
-LRCX,SHORT,185.01,1.46,19.2,Marteau
-AMAT,SHORT,311.18,1.28,18.9,3 indicateurs verts
-CLSK,LONG,5.18,1.59,25.8,3 indicateurs verts
-COMP,LONG,10.61,1.49,81.0,3 indicateurs verts
+LRCX,LONG,198.08,1.25,37.9,3 indicateurs verts
+MDB,LONG,327.89,1.24,71.3,3 indicateurs verts
+SHOP,SHORT,136.86,1.41,49.5,3 indicateurs verts
+IREN,LONG,14.89,1.28,34.1,3 indicateurs verts
+BE,LONG,192.42,1.36,68.6,3 indicateurs verts
+ASTS,LONG,28.59,1.7,42.3,3 indicateurs verts
+QBTS,LONG,8.12,1.29,38.4,3 indicateurs verts
