@@ -1,3 +1,4 @@
 Ticker,Direction,Price,Rel_Volume,Stoch_K,Pattern
-HOOD,LONG,73.2,1.57,63.9,3 indicateurs verts
-CLSK,LONG,5.61,1.29,50.5,3 indicateurs verts
+APP,SHORT,389.04,1.52,46.6,3 indicateurs verts
+COIN,LONG,98.55,1.52,26.3,3 indicateurs verts
+SHOP,LONG,147.02,2.0,72.4,Etoile filante
