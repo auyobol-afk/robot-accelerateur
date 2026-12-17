@@ -1,1 +1,4 @@
-
+Ticker,Direction,Price,Rel_Volume,Stoch_K,Pattern
+WDC,LONG,313.16,1.23,68.5,Etoile filante
+DKNG,SHORT,16.1,1.38,19.3,Marteau Doji
+RKLB,LONG,57.02,1.26,77.1,3 indicateurs verts
