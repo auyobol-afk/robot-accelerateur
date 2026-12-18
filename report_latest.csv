@@ -1,2 +1,4 @@
 Ticker,Direction,Price,Rel_Volume,Stoch_K,Pattern
-CIFR,LONG,7.43,1.53,72.1,3 indicateurs verts
+HOOD,LONG,72.43,1.25,73.5,3 indicateurs verts
+UPST,LONG,17.42,1.41,75.1,3 indicateurs verts
+CIFR,LONG,7.44,1.79,72.7,3 indicateurs verts
