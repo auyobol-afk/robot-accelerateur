@@ -1,1 +1,11 @@
-
+Ticker,Direction,Price,Rel_Volume,Stoch_K,Pattern
+INTC,LONG,58.8,1.38,59.5,3 indicateurs verts
+STX,LONG,613.57,1.81,84.9,3 indicateurs verts
+LRCX,LONG,197.18,1.84,60.1,Marteau
+AMAT,LONG,328.26,1.85,63.7,3 indicateurs verts
+KLAC,LONG,152.82,1.79,83.2,3 indicateurs verts
+NXPI,LONG,273.59,1.42,72.8,3 indicateurs verts
+MCHP,LONG,64.51,3.48,76.5,3 indicateurs verts
+DKNG,LONG,17.05,1.36,56.6,3 indicateurs verts
+FSLR,LONG,149.51,1.38,67.5,3 indicateurs verts
+QBTS,LONG,10.42,1.38,77.6,3 indicateurs verts
